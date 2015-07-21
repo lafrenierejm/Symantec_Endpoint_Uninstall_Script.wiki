@@ -1,4 +1,4 @@
-This project was written while under the employment of [http://www.lcub.com/SitePages/Home.aspx](Lenoir City Utilities Board) in Lenoir City, Tennessee.  
+This project was written while under the employment of [Lenoir City Utilities Board](http://www.lcub.com/SitePages/Home.aspx) in Lenoir City, Tennessee.  
 
 # Powerscript syntax
 Commands and flags are typed out fully as listed on [SS64.com](SS64.com). Commands begin with uppercase, flags begin with lowercase.
