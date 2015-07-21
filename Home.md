@@ -3,7 +3,7 @@ This project was written while under the employment of [http://www.lcub.com/Site
 # Powerscript syntax
 Commands and flags are typed out fully as listed on [SS64.com](SS64.COM). Commands begin with uppercase, flags begin with lowercase.
 
-Variable names follow the [https://en.wikipedia.org/wiki/CamelCase](camelCase convention).  
+Variable names follow camelCase convention.
 
 # References
 The script follows the commands detailed by Symantec in their [https://support.symantec.com/en_US/article.TECH161956.html]("Manually uninstall Endpoint Protection 12.1 clients - Windows Vista, 7 or Windows Server 2008 (32 and 64-bit)" article) (TECH161956).
